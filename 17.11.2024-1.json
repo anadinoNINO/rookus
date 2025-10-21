@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Peggy Burns",
+    "age": 50,
+    "address": {
+        "street": "Hogan Mountains",
+        "city": "Lake Katrina",
+        "state": "Wyoming",
+        "zip": "71413"
+    },
+    "contact": {
+        "phone": "(728)747-1880",
+        "servicePhone": "800679750"
+    },
+    "birthday": "1975-16-09",
+    "ip": "203.243.54.30",
+    "foo": "bar",
+    "profile": {
+        "about": "Budget mention yes part himself along real. Us eight science above. Usually break pay medical be choose southern sometimes. Employee minute actually play station over.",
+        "bio": "Agreement ask how argue something measure whatever. Improve bill receive return staff threat."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
