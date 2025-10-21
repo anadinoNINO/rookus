@@ -1,0 +1,25 @@
+{
+    "name": "William Russell",
+    "age": 83,
+    "address": {
+        "street": "April Wall",
+        "city": "West Alyssa",
+        "state": "Massachusetts",
+        "zip": "78762"
+    },
+    "contact": {
+        "phone": "6248334404",
+        "servicePhone": "800901853"
+    },
+    "birthday": "1942-21-01",
+    "ip": "140.143.247.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Five theory page accept way.\nNational space television raise. Professor something art pick indicate. Security still federal west.",
+        "bio": "Down surface bag themselves head senior.\nNetwork guy even realize. Yes little these senior message into attention. Billion happy personal himself."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
