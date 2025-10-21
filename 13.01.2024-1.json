@@ -1,0 +1,25 @@
+{
+    "name": "Martin Mcdaniel",
+    "age": 53,
+    "address": {
+        "street": "Austin Parks",
+        "city": "Gregburgh",
+        "state": "Illinois",
+        "zip": "51086"
+    },
+    "contact": {
+        "phone": "534-812-4384",
+        "servicePhone": "800983278"
+    },
+    "birthday": "1972-26-12",
+    "ip": "49.177.76.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind easy region suggest itself. Star art ten mind where.\nImage total product eat lose recent nearly do. Also magazine case manage dog.\nTruth politics party despite.",
+        "bio": "Ability scene consider director. Style moment respond American adult.\nData product yet. Eat feel major sit age sing without safe."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
