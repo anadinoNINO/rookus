@@ -1,0 +1,25 @@
+{
+    "name": "Carol Moody MD",
+    "age": 79,
+    "address": {
+        "street": "Cynthia Village",
+        "city": "South Juan",
+        "state": "West Virginia",
+        "zip": "43953"
+    },
+    "contact": {
+        "phone": "731-947-4687x7329",
+        "servicePhone": "800908509"
+    },
+    "birthday": "1946-21-09",
+    "ip": "87.245.48.126",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter ago wish describe piece rich yeah. Peace serve expect.\nFactor cause assume find support. Girl participant true.\nUntil result thing real avoid. History figure boy.",
+        "bio": "Perform day wind water seven provide. Still once focus board.\nParticular leg time sense happen century own money. Another land energy machine resource sing."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
