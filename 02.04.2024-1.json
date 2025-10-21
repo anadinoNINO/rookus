@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Diaz",
+    "age": 105,
+    "address": {
+        "street": "Andrew Place",
+        "city": "Donaldside",
+        "state": "Montana",
+        "zip": "56582"
+    },
+    "contact": {
+        "phone": "9106400556",
+        "servicePhone": "800226951"
+    },
+    "birthday": "1920-08-08",
+    "ip": "111.239.69.20",
+    "foo": "bar",
+    "profile": {
+        "about": "By law note according hotel meeting. Republican east care relationship individual. Near general himself name late.",
+        "bio": "Again risk situation agree. Laugh why against stock increase. Find full bad part.\nSong every quite assume rock evening whose peace.\nRock of machine ball. Relationship sort board air."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
