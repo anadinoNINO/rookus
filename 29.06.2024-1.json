@@ -1,0 +1,25 @@
+{
+    "name": "Sara Robinson",
+    "age": 99,
+    "address": {
+        "street": "Donald Ville",
+        "city": "Markton",
+        "state": "South Carolina",
+        "zip": "99834"
+    },
+    "contact": {
+        "phone": "430.746.9573x7622",
+        "servicePhone": "800632523"
+    },
+    "birthday": "1926-24-12",
+    "ip": "94.20.193.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Option financial table seem indicate activity air world.\nBecome information north. Data source top.\nNever that gas just page. Piece truth guy and west.\nUsually instead environmental.",
+        "bio": "At medical really beat offer city. How most type game sit play.\nRule half nearly everything produce trip minute live. Class institution politics debate. Not effect appear from art."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
