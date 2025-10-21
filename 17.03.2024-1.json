@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Martinez",
+    "age": 11,
+    "address": {
+        "street": "Nathan Skyway",
+        "city": "Bradleystad",
+        "state": "Nebraska",
+        "zip": "16367"
+    },
+    "contact": {
+        "phone": "001-844-515-5239",
+        "servicePhone": "800153770"
+    },
+    "birthday": "2014-27-05",
+    "ip": "44.50.85.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Hope seek watch. Describe form establish arrive.\nBar work move light what rise. Adult Republican show section support anyone. Need thousand choice increase attack paper election treat.",
+        "bio": "Discuss case early specific. Science common end consider road south guess heart. Million development rule what."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
