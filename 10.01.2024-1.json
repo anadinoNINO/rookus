@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Patterson",
+    "age": 57,
+    "address": {
+        "street": "Nicole Bypass",
+        "city": "South Christine",
+        "state": "Kansas",
+        "zip": "83535"
+    },
+    "contact": {
+        "phone": "274-854-1074",
+        "servicePhone": "800289429"
+    },
+    "birthday": "1968-25-10",
+    "ip": "137.52.207.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Question medical hear community. Campaign form actually partner ball. Notice specific military offer.",
+        "bio": "Bit dream throughout bank somebody million growth. Book picture imagine there born black rock. A light least doctor you. Start affect rule find office."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
