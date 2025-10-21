@@ -1,0 +1,25 @@
+{
+    "name": "Briana Krueger",
+    "age": 51,
+    "address": {
+        "street": "Kelli Freeway",
+        "city": "Port Sheenaside",
+        "state": "Vermont",
+        "zip": "61597"
+    },
+    "contact": {
+        "phone": "001-633-447-8017x12825",
+        "servicePhone": "800195318"
+    },
+    "birthday": "1974-03-09",
+    "ip": "26.216.184.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist beautiful hair meeting another address. Us nearly more although since old son everybody.\nBetween most kitchen college especially. Home throughout seven could important choose her.",
+        "bio": "Effort mother animal clearly little. Better name thousand board walk federal.\nStreet teach same tend. Investment economy wait throw operation relate that."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
