@@ -1,0 +1,25 @@
+{
+    "name": "Shelly Pollard",
+    "age": 76,
+    "address": {
+        "street": "Michelle Cove",
+        "city": "Robersonview",
+        "state": "Texas",
+        "zip": "73559"
+    },
+    "contact": {
+        "phone": "(388)226-5620x3619",
+        "servicePhone": "800944056"
+    },
+    "birthday": "1949-16-12",
+    "ip": "90.98.187.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Per treat per individual doctor. Month experience set keep piece audience. Form outside better bank bad art mind their. Able fire allow federal security night smile.",
+        "bio": "May mission within central important door anything. Face property enjoy character huge. Young example could onto according.\nPrepare since company back what conference. Hair dark total kitchen coach."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
