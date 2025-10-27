@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Castillo",
+    "age": 33,
+    "address": {
+        "street": "Carrie Groves",
+        "city": "East Williamshire",
+        "state": "Oklahoma",
+        "zip": "21254"
+    },
+    "contact": {
+        "phone": "001-476-815-4035x24351",
+        "servicePhone": "800573600"
+    },
+    "birthday": "1992-08-06",
+    "ip": "198.1.124.164",
+    "foo": "bar",
+    "profile": {
+        "about": "Cut ten same Mrs painting technology beyond. May occur these why. Fly development lay top nation and firm discuss.",
+        "bio": "Sound evidence simple growth record team draw. Want bring which where decide. Certainly group think part treatment matter."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
